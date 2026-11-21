@@ -1,6 +1,6 @@
 # TRACE — Forensic IPsec Tunnel Analyzer
 
-[![CI](https://github.com/SIH-2026/trace/actions/workflows/ci.yml/badge.svg)](https://github.com/SIH-2026/trace/actions)
+[![CI](https://github.com/ArushJain-697/SIH-2026_NTRO/actions/workflows/ci.yml/badge.svg)](https://github.com/ArushJain-697/SIH-2026_NTRO/actions)
 
 TRACE extracts cryptographic evidence from IPsec tunnel captures, evaluates it
 against versioned security baselines (RFC 8221, RFC 8247), and produces graded
